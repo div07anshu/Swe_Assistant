@@ -8,3 +8,8 @@ __pycache__/
 
 .vscode/
 .DS_Store
+*.sqlite3
+*.sqlite
+*.db
+data/
+app/data/
